@@ -1,0 +1,26 @@
+# Секреты и локальная конфигурация
+.env
+
+# Виртуальное окружение (не загружать на GitHub)
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# База данных (локальные данные)
+*.db
+
+# Прочее
+.DS_Store
+*.log
+.idea/
+.vscode/
